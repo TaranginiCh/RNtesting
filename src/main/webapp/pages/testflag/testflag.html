@@ -1,0 +1,27 @@
+<wm-page name="page1">
+    <wm-mobile-navbar name="mobile_navbar1"></wm-mobile-navbar>
+    <wm-content name="content1">
+        <wm-left-panel content="leftnav" name="left_panel1"></wm-left-panel>
+        <wm-page-content columnwidth="12" name="page_content1">
+            <wm-container name="successLogicContainer">
+                <wm-layoutgrid name="layoutgrid4">
+                    <wm-gridrow name="gridrow17" class="p-t-5">
+                        <wm-gridcolumn name="gridcolumn9" class="col-xs-12 d-flex">
+                            <wm-container name="container15" show="true">
+                                <wm-icon iconclass="fs-check-circle fs-cross-checked text-icon-success-rnc"
+                                    class="success-icon text-icon-success-rnc" name="checkCircleSuccessIcon"
+                                    hint="bind:Prefab.appLocale.Change_Future_Paycheck_Contrib_Successicon_Tooltip">
+                                </wm-icon>
+                                <wm-label name="successConfirmationTextLabel"
+                                    caption="bind:&quot;**&quot;+ Variables.staticVariable1.dataSet.dataValue +&quot;**&quot; +&quot; Your request to change your paycheck contributions and/or automatic contribution escalation has been submitted to Pending Transactions on 4-2.1-2023 at 04:44 AM Asia/Calcutta.&quot;"
+                                    class="p-l-17-rnc body-normal-text"></wm-label>
+                            </wm-container>
+                        </wm-gridcolumn>
+                    </wm-gridrow>
+                </wm-layoutgrid>
+            </wm-container>
+            <wm-prefab prefabname="datatablePrefab" name="datatablePrefab1"></wm-prefab>
+        </wm-page-content>
+    </wm-content>
+    <wm-mobile-tabbar name="mobile_tabbar1"></wm-mobile-tabbar>
+</wm-page>

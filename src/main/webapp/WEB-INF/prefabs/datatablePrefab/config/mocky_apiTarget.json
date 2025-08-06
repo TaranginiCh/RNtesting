@@ -1,0 +1,116 @@
+{
+  "basePath" : "${rest.mocky.basepath}",
+  "paths" : {
+    "/b0c0a51d-84b4-4bee-b6db-7f15af5658fc" : {
+      "x-WM-BASE_PATH" : "/b0c0a51d-84b4-4bee-b6db-7f15af5658fc",
+      "x-WM-TAG" : "RestServiceVirtualController",
+      "x-WM-RELATIVE_PATH" : "",
+      "get" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "mocky_RestServiceVirtualController-invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "x-WM-IS_LIST" : true,
+              "type" : "array",
+              "items" : {
+                "$ref" : "#/definitions/Response.RootResponseROOTEntryItem"
+              }
+            },
+            "description" : "Success"
+          }
+        },
+        "tags" : [ "RestServiceVirtualController" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-COMPLETE_PATH" : "${rest.mocky.scheme}://${rest.mocky.host}${rest.mocky.basepath}/b0c0a51d-84b4-4bee-b6db-7f15af5658fc"
+    }
+  },
+  "host" : "${rest.mocky.host}",
+  "schemes" : [ "${rest.mocky.scheme}" ],
+  "definitions" : {
+    "Response.RootResponseROOTEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "mocky.Response.RootResponseROOTEntryItem",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ],
+      "required" : [ "amount", "companyName", "confirmationNumber", "date", "emailAddress", "money", "name", "phoneNumber", "requestType", "requestTypeId", "requestedFor", "status", "time", "updatedDate", "updatedTime" ],
+      "properties" : {
+        "requestedFor" : {
+          "type" : "string"
+        },
+        "date" : {
+          "type" : "string"
+        },
+        "updatedTime" : {
+          "type" : "string"
+        },
+        "amount" : {
+          "type" : "string"
+        },
+        "requestType" : {
+          "type" : "string"
+        },
+        "requestTypeId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "companyName" : {
+          "type" : "string"
+        },
+        "updatedDate" : {
+          "type" : "string"
+        },
+        "emailAddress" : {
+          "type" : "string"
+        },
+        "confirmationNumber" : {
+          "type" : "string"
+        },
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "money" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "time" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "mocky.RootResponse",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ],
+      "required" : [ "RootResponseROOT" ],
+      "properties" : {
+        "RootResponseROOT" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.RootResponseROOTEntryItem"
+          }
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "9310061c-7743-42eb-9d73-2f958906c80d",
+    "x-WM-SERVICE_ID" : "mocky2",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "RestServiceVirtualController",
+    "description" : "Rest service swagger documentation"
+  } ]
+}

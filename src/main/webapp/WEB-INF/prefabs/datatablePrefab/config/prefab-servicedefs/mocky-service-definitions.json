@@ -1,0 +1,27 @@
+{
+  "mocky_RestServiceVirtualController-invoke" : {
+    "id" : "mocky_RestServiceVirtualController-invoke",
+    "crudOperationId" : null,
+    "service" : "mocky2",
+    "controller" : "RestServiceVirtualController",
+    "operationType" : null,
+    "type" : "array",
+    "wmServiceOperationInfo" : {
+      "name" : "invoke",
+      "methodType" : "get",
+      "relativePath" : "/mocky/b0c0a51d-84b4-4bee-b6db-7f15af5658fc",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ ],
+      "definitions" : { },
+      "produces" : [ "application/json" ],
+      "consumes" : [ "application/json" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  }
+}

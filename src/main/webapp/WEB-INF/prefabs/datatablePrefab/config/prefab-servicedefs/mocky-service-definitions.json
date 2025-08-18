@@ -1,9 +1,9 @@
 {
-  "mocky_RestServiceVirtualController-invoke" : {
-    "id" : "mocky_RestServiceVirtualController-invoke",
+  "mocky_invoke" : {
+    "id" : "mocky_invoke",
     "crudOperationId" : null,
     "service" : "mocky2",
-    "controller" : "RestServiceVirtualController",
+    "controller" : "mocky",
     "operationType" : null,
     "type" : "array",
     "wmServiceOperationInfo" : {

@@ -1,10 +1,15 @@
 <wm-partial name="partial1">
-    <wm-label padding="unset" class="p" type="p" name="label1"
-        caption="bind:Variables.staticVariable1.dataSet.dataValue"></wm-label>
+    <wm-label padding="unset" class="p" type="p" name="label1" caption="bind:Prefab.appLocale.LABEL_ACTIONS"></wm-label>
     <wm-label padding="unset" class="p" type="p" name="label2"
         caption="bind:'**'+ Prefab.Variables.staticVariableFis.dataSet.dataValue + '**' + &quot;sahana&quot;">
     </wm-label>
-    <!-- <wm-container name="successLogicContainer">
+    <wm-label padding="unset" class="p" type="p" name="label3"
+        caption="bind:'**'+ Prefab.Variables.staticVariableFis.dataSet.dataValue + '**' + &quot;  sahana123456789  &quot;  + ' '+  ((Prefab.Variables.staticVariableFis.dataSet.dataValue ==&quot;test123456&quot;)? &quot;yes&quot;:&quot;no&quot;)">
+    </wm-label>
+    <wm-label
+        caption="bind:'**'+Prefab.Variables.staticVariableFis.dataSet.message+'**'+' '+(Prefab.Variables.staticVariableFis.dataSet.length&gt;0 )? Prefab.appLocale.LABEL_ACTIONS : Prefab.appLocale.LABEL_ACTIONS"
+        name="label33"></wm-label>
+    <!-- <wm-container name=" successLogicContainer">
 <wm-layoutgrid name="layoutgrid4">
 <wm-gridrow name="gridrow5">
 <wm-gridcolumn class="col-sm-12 p-b-5" name="gridcolumn7">

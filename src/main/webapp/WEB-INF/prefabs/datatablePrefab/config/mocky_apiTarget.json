@@ -3,13 +3,13 @@
   "paths" : {
     "/b0c0a51d-84b4-4bee-b6db-7f15af5658fc" : {
       "x-WM-BASE_PATH" : "/b0c0a51d-84b4-4bee-b6db-7f15af5658fc",
-      "x-WM-TAG" : "RestServiceVirtualController",
+      "x-WM-TAG" : "mocky",
       "x-WM-RELATIVE_PATH" : "",
       "get" : {
         "x-WM-METHOD_NAME" : "invoke",
         "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
         "produces" : [ "application/json" ],
-        "operationId" : "mocky_RestServiceVirtualController-invoke",
+        "operationId" : "mocky_invoke",
         "responses" : {
           "200" : {
             "schema" : {
@@ -22,7 +22,7 @@
             "description" : "Success"
           }
         },
-        "tags" : [ "RestServiceVirtualController" ],
+        "tags" : [ "mocky" ],
         "consumes" : [ "application/json" ]
       },
       "x-WM-COMPLETE_PATH" : "${rest.mocky.scheme}://${rest.mocky.host}${rest.mocky.basepath}/b0c0a51d-84b4-4bee-b6db-7f15af5658fc"
@@ -33,7 +33,7 @@
   "definitions" : {
     "Response.RootResponseROOTEntryItem" : {
       "x-WM-FULLY_QUALIFIED_NAME" : "mocky.Response.RootResponseROOTEntryItem",
-      "x-WM-TAGS" : [ "RestServiceVirtualController" ],
+      "x-WM-TAGS" : [ "mocky" ],
       "required" : [ "amount", "companyName", "confirmationNumber", "date", "emailAddress", "money", "name", "phoneNumber", "requestType", "requestTypeId", "requestedFor", "status", "time", "updatedDate", "updatedTime" ],
       "properties" : {
         "requestedFor" : {
@@ -86,7 +86,7 @@
     },
     "RootResponse" : {
       "x-WM-FULLY_QUALIFIED_NAME" : "mocky.RootResponse",
-      "x-WM-TAGS" : [ "RestServiceVirtualController" ],
+      "x-WM-TAGS" : [ "mocky" ],
       "required" : [ "RootResponseROOT" ],
       "properties" : {
         "RootResponseROOT" : {
@@ -110,7 +110,7 @@
     "x-WM-USE_WITH_CREDENTIALS" : false
   },
   "tags" : [ {
-    "name" : "RestServiceVirtualController",
+    "name" : "mocky",
     "description" : "Rest service swagger documentation"
   } ]
 }

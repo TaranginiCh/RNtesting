@@ -5,14 +5,14 @@
   <parent>
     <groupId>com.wavemaker.app</groupId>
     <artifactId>wavemaker-app-parent</artifactId>
-    <version>11.11.7</version>
+    <version>11.12.0</version>
   </parent>
   <groupId>com.wavemaker.project</groupId>
   <artifactId>UnnecessaryFiles</artifactId>
   <version>1.0</version>
   <packaging>war</packaging>
   <properties>
-    <wavemaker.app.runtime.ui.version>11.11.7-rc.217</wavemaker.app.runtime.ui.version>
+    <wavemaker.app.runtime.ui.version>11.12.0-rc.219</wavemaker.app.runtime.ui.version>
     <wavemaker.artifactType>wmmobile</wavemaker.artifactType>
   </properties>
   <build>

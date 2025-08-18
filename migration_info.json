@@ -1,0 +1,42 @@
+{
+  "migrationTaskDetailsList" : [ {
+    "onReleaseVersion" : "11.11",
+    "migrationVersion" : 1111.01,
+    "migrationMessages" : [ {
+      "msg" : "Added enableSkipToMainContent property with default value as false in .wmproject.properties",
+      "args" : [ ]
+    }, {
+      "msg" : "Added enablePrettification property with value default as true in .wmproject.properties",
+      "args" : [ ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.11",
+    "migrationVersion" : 1111.02,
+    "migrationMessages" : [ ]
+  }, {
+    "onReleaseVersion" : "11.11",
+    "migrationVersion" : 1111.03,
+    "migrationMessages" : [ {
+      "msg" : "added error-icon.png to resources/assets folder",
+      "args" : [ ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.11",
+    "migrationVersion" : 1111.04,
+    "migrationMessages" : [ {
+      "msg" : "Updated operationId and tag names in {} prefab(s)",
+      "args" : [ 1 ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.11",
+    "migrationVersion" : 1111.05,
+    "migrationMessages" : [ ]
+  }, {
+    "onReleaseVersion" : "11.11",
+    "migrationVersion" : 1111.06,
+    "migrationMessages" : [ {
+      "msg" : "Added Components (package.json, tsconfig.json, scripts, src)  to webapps/extensions folder",
+      "args" : [ ]
+    } ]
+  } ]
+}
